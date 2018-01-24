@@ -2,7 +2,7 @@ In-class Exercise #1
 Screenshots of installed applications.
 
 1. Screenshot of the GitHub desktop
-![](C:\Users\smart\Desktop\1.png)
+![](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/img/1.PNG?raw=true)
 
 2. Screenshot of Zenhub plugin in your browser
 ![](C:\Users\smart\Desktop\2.png)
