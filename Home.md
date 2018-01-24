@@ -1,5 +1,5 @@
 # In-class Exercise #1
-# Screenshots of installed applications.
+## Screenshots of installed applications.
 
 **1. Screenshot of the GitHub desktop**
 ![](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/img/1.PNG?raw=true)
