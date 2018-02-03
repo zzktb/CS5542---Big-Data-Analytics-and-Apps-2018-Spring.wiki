@@ -50,11 +50,15 @@ Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark)
 
 ***
 
-
 # ICP-2
 
 ### Spark Programming
+
+Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/ICP-2/source).
+
 Write a spark program to group the words in a given text file based on their starting letters.
+
+![](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-2/documents/Capture.PNG?raw=true)
 
 ***
 
