@@ -3,6 +3,7 @@
 ***
 
 # ICP-3
+Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/ICP-3).
 ### Linear Regression:
 Implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
 1. Build the model using 50 iterations
@@ -37,7 +38,7 @@ Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark)
 
 * WSSSE at different test conditions.
 
-  n_f| iterations 30  | iterations 50  |  iterations 100  |  iterations 200 
+  n_clusters | iterations 30  | iterations 50  |  iterations 100  |  iterations 200 
   -----------|----------------|----------------|------------------|----------------
   3     |  209665238     |    209665238   |    209665238     |  209665238 
   4     |  **49825658** |    209665234   |    49825658      |  49825658
@@ -49,20 +50,56 @@ Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark)
 
 ***
 
-# ICP-1
-## Screenshots of installed applications.
 
-### 1. Screenshot of the GitHub desktop
+# ICP-2
+
+### Spark Programming
+Write a spark program to group the words in a given text file based on their starting letters.
+
+***
+
+# ICP-1
+
+### Complete the following installations.
+
+* GitHub desktop and Git shell.
+
+* ZenHub Plugin
+
+* IDE (IntelliJ, PyCharm, Android Studio)
+
+* sbt
+
+* Apache Spark
+
+* Python3
+
+* Tensorflow
+
+1. Screenshot of the GitHub desktop
+
 ![Github Desktop](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/1.PNG?raw=true)
-### 2. Screenshot of Zenhub plugin in your browser
+
+2. Screenshot of Zenhub plugin in your browser
+
 ![Zenhub](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/2.PNG?raw=true)
-### 3. Screenshots of installed IDEs IntelliJ, PyCharm and Android Studio.
+
+3. Screenshots of installed IDEs IntelliJ, PyCharm and Android Studio.
+
 ![IntelliJ, PyCharm, Android Studio](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/3.PNG?raw=true)
-### 4. Screenshot of installed sbt
+
+4. Screenshot of installed sbt
+
 ![sbt](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/4.PNG?raw=true)
-### 5. Screenshot of Spark
+
+5. Screenshot of Spark
+
 ![Spark](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/5.PNG?raw=true)
-### 6. Screenshot of Python version
+
+6. Screenshot of Python version
+
 ![Python Version](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/6.PNG?raw=true)
-### 7. Screenshot of Tensorflow run results
+
+7. Screenshot of Tensorflow run results
+
 ![Tensorflow](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-1/img/7.PNG?raw=true)
