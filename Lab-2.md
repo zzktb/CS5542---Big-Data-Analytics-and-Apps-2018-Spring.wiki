@@ -70,3 +70,10 @@ details of annotation can be found in file [`Documentation/projectdata-annotatio
 
 # PART II: Image Classification
 
+### Random Forest Tree
+
+![random_forest_tree_result](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/Classification/Documentation/random_forest_tree.png?raw=true)
+
+### Decision Forest Tree
+
+### Naive Bayes 
