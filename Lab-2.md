@@ -4,8 +4,8 @@
 ## Test sequence
 
 1. SampleVideo_360x240_1mb.mkv (294 frames)
-2. SampleVideo_640x360_1mb.mkv
-3. SampleVideo_720x480_1mb.mkv
+2. SampleVideo_640x360_1mb.mkv (198 frames)
+3. SampleVideo_720x480_1mb.mkv (175 frames)
 
 ## Key Frame Detection
 
@@ -45,3 +45,19 @@
 ![annotated_1](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/annotated_1.png?raw=true)
 
 * Details of annotation can be found in file [`Documentation/projectdata-annotationOutput-seq1.txt`](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/projectdata-annotationOutput-seq1.txt)
+
+### For sequence 2 and Sequence 3, the same process will be repeated. Annotated key frames are directly given as below.
+
+* Sequence 2
+
+details of annotation can be found in file [`Documentation/projectdata-annotationOutput-seq2.txt`](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/projectdata-annotationOutput-seq2.txt)
+
+![annotated_2](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/annotated_2.png?raw=true)
+
+* Sequence 3
+
+details of annotation can be found in file [`Documentation/projectdata-annotationOutput-seq3.txt`](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/projectdata-annotationOutput-seq3.txt)
+
+![annotated_3](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/annotated_3.png?raw=true)
+
+
