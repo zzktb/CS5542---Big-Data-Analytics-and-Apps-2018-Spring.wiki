@@ -3,7 +3,7 @@
 ***
 
 # ICP-3
-Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/ICP-3).
+Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/Lab-2).
 ### Linear Regression:
 Implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
 1. Build the model using 50 iterations
