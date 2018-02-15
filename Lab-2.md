@@ -76,4 +76,8 @@ details of annotation can be found in file [`Documentation/projectdata-annotatio
 
 ### Decision Forest Tree
 
+[https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/Classification/Documentation/decision_tree.png?raw=true](decision_tree)
+
 ### Naive Bayes 
+
+![naive_bayes](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/Classification/Documentation/naive_bayes.png?raw=true)
