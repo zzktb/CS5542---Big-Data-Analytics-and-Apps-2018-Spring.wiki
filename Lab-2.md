@@ -4,7 +4,7 @@
 
 # PART I: Image Annotation
 
-Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/Lab-2/VideoAnnotation).
+Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/Lab-2).
 
 ## Test sequence
 
