@@ -36,6 +36,12 @@
 
 ## Image Annotation
 
-1. Before build Clarifai object, need to change appID and secret.
-2. Use Clarifai to annotate frames with different categories for differnet regions, also with corresponding probabilities.
+1. Before building Clarifai object, need to change appID and secret.
+2. Use Clarifai to annotate frames with different categories for different regions, also with corresponding probabilities.
 
+### Results
+* Annotated keyframes
+
+![annotated_1](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/annotated_1.png?raw=true)
+
+* Details of annotation can be found in file [`Documentation/projectdata-annotationOutput-seq1.txt`](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/projectdata-annotationOutput-seq1.txt)
