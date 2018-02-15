@@ -1,6 +1,11 @@
 ## Zhaobin Zhang (ID 25) Fei Wu (ID 24) Team 2-2
 
 ***
+
+# PART I: Image Annotation
+
+Code can be found [here](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/tree/master/Lab-2/VideoAnnotation).
+
 ## Test sequence
 
 1. SampleVideo_360x240_1mb.mkv (294 frames)
@@ -60,4 +65,8 @@ details of annotation can be found in file [`Documentation/projectdata-annotatio
 
 ![annotated_3](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-2/VideoAnnotation/Documentation/annotated_3.png?raw=true)
 
+
+***
+
+# PART II: Image Classification
 
