@@ -86,7 +86,7 @@ Histogram : [ 0.0025188916, 0.0, 0.005037783, 0.0, 0.0, 0.0025188916, 0.00755667
 ***
 
 
-## Show results in bronwser
+## Show results in browser
 
 ### Training
 
