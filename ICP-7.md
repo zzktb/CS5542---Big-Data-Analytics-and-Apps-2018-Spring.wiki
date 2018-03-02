@@ -20,15 +20,15 @@ The source code is available [here](https://github.com/zzktb/CS5542---Big-Data-A
 
 ***
 
-1. Set input and add noise to training data
+### 1. Set input and add noise to training data
 
   ![noise](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-7/Documentation/noise.JPG?raw=true)
 
-2. Compute error
+### 2. Compute error
 
   ![err](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-7/Documentation/err.JPG?raw=true)
 
-3. Results
+### 3. Results
 
   ![results](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-7/Documentation/results.JPG?raw=true)
 
