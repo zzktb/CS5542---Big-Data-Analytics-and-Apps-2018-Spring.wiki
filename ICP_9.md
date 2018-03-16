@@ -24,6 +24,24 @@
 
 ![both_changed](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP_9/Documentation/AdagradOptimizer_changed_filtersize.png?raw=true)
 
+### Tensorboard snapshots
+
+* Cross-entropy loss curve
+
+![scalar](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP_9/Documentation/tb-scalar.png?raw=true)
+
+* Graph
+
+![graph](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP_9/Documentation/tb-graph.png?raw=true)
+
+* Histogram
+
+![hist](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP_9/Documentation/tb-histogram.png?raw=true)
+
+* Distribution
+
+![dist](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP_9/Documentation/tf-distribution.png?raw=true)
+
 ### Conclusion
 1. Adam is much better than Adagrad. It leads to faster convergence.
 2. There is only tiny difference when only changing the number of filters. This can be inferred that the number of filters does not really matter in this case. 
