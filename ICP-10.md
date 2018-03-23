@@ -29,3 +29,7 @@
 ### Tensorboard Visualization
 
 ![tensorboard](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/ICP-10/Documentation/tb.png?raw=true)
+
+### Conclusion & Analysis
+
+There is only tiny difference when the number of iteration times decreases to 100 from 200. This demonstrates that Inception is a pretty good model. And with more iteration times, the accuracy will still keep improving. Therefore, in real applications, the number of iteration times should keep increase until the accuracy no longer improves.
