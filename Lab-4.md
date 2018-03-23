@@ -28,7 +28,11 @@ After executing the python script, the names of each class will be renamed. Belo
 
 ### 1. The training and test dataset is preprocessed to MNIST format. [[Code]](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-4/source/convert_image_to_mnist_format.py)
 
+![2](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-4/Documentation/2.png?raw=true)
+
 ### 2. Train the model with batch size of 32 and plot training cost. [[Code]](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-4/source/mnist_run.py)
+
+![3](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-4/Documentation/3.png?raw=true)
 
 ### 3. Plot training cost and accuracy
 
