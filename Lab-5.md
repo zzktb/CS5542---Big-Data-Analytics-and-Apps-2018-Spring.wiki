@@ -51,3 +51,8 @@ The accuracy of CNN model is ~70%. Please see the picture below for details.
 
 ![accuracy](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-5/Documentation/accuracy.png?raw=true)
 
+## 3. Creating Web applications for prediction results.
+
+In this section, one hat image will be used as one of the prediction examples. The prediction result is pretty good, as high as 98.6%.
+
+![prediction_results](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-5/Documentation/predict_results.png?raw=true)
