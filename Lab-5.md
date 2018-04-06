@@ -33,6 +33,10 @@ The accuracy of CNN model is ~70%. Please see the picture below for details.
 
 ![accuracy_cnn](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-5/Documentation/mnist_accuracy.png?raw=true)
 
+* The loss curve from tensorboard.
+
+![tensorboard](https://github.com/zzktb/CS5542---Big-Data-Analytics-and-Apps-2018-Spring/blob/master/Lab-5/Documentation/tensorboard.png?raw=true)
+
 ## 2. Use Inception model on my dataset
 
 * Replace the dataset with our own dataset.
